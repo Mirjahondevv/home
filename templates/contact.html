@@ -1,16 +1,10 @@
-<!-- /*
-* Template Name: Property
-* Template Author: Untree.co
-* Template URI: https://untree.co/
-* License: https://creativecommons.org/licenses/by/3.0/
-*/ -->
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="author" content="Untree.co" />
-    <link rel="shortcut icon" href="favicon.png" />
+    <link rel="shortcut icon" href="{% static 'favicon.png' %}" />
 
     <meta name="description" content="" />
     <meta name="keywords" content="bootstrap, bootstrap5" />
@@ -22,12 +16,12 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="fonts/icomoon/style.css" />
-    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css" />
+    <link rel="stylesheet" href="{% static 'fonts/icomoon/style.css' %}" />
+    <link rel="stylesheet" href="{% static 'fonts/flaticon/font/flaticon.css' %}" />
 
-    <link rel="stylesheet" href="css/tiny-slider.css" />
-    <link rel="stylesheet" href="css/aos.css" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="{% static 'css/tiny-slider.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/aos.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
 
     <title>
       Property &mdash; Free Bootstrap 5 Website Template by Untree.co
@@ -88,7 +82,7 @@
 
     <div
       class="hero page-inner overlay"
-      style="background-image: url('images/hero_bg_1.jpg')"
+      style="background-image: url('../static/images/hero_bg_1.jpg')"
     >
       <div class="container">
         <div class="row justify-content-center align-items-center">
@@ -203,7 +197,7 @@
         </div>
       </div>
     </div>
-    <!-- /.untree_co-section -->
+
 
     <div class="site-footer">
       <div class="container">
@@ -220,9 +214,9 @@
                 </li>
               </ul>
             </div>
-            <!-- /.widget -->
+
           </div>
-          <!-- /.col-lg-4 -->
+
           <div class="col-lg-4">
             <div class="widget">
               <h3>Sources</h3>
@@ -243,9 +237,9 @@
                 <li><a href="#">Creative</a></li>
               </ul>
             </div>
-            <!-- /.widget -->
+
           </div>
-          <!-- /.col-lg-4 -->
+
           <div class="col-lg-4">
             <div class="widget">
               <h3>Links</h3>
@@ -276,20 +270,15 @@
                 </li>
               </ul>
             </div>
-            <!-- /.widget -->
+
           </div>
-          <!-- /.col-lg-4 -->
+
         </div>
-        <!-- /.row -->
+
 
         <div class="row mt-5">
           <div class="col-12 text-center">
-            <!-- 
-              **==========
-              NOTE: 
-              Please don't remove this copyright link unless you buy the license here https://untree.co/license/  
-              **==========
-            -->
+
 
             <p>
               Copyright &copy;
@@ -298,7 +287,7 @@
               </script>
               . All Rights Reserved. &mdash; Designed with love by
               <a href="https://untree.co">Untree.co</a>
-              <!-- License information: https://untree.co/license/ -->
+
             </p>
             <div>
               Distributed by
@@ -307,11 +296,10 @@
           </div>
         </div>
       </div>
-      <!-- /.container -->
-    </div>
-    <!-- /.site-footer -->
 
-    <!-- Preloader -->
+
+    </div>
+
     <div id="overlayer"></div>
     <div class="loader">
       <div class="spinner-border" role="status">
@@ -319,11 +307,11 @@
       </div>
     </div>
 
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/tiny-slider.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/navbar.js"></script>
-    <script src="js/counter.js"></script>
-    <script src="js/custom.js"></script>
+    <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'static/js/tiny-slider.js' %}"></script>
+    <script src="{% static 'static/js/aos.js' %}"></script>
+    <script src="{% static 'static/js/navbar.js' %}"></script>
+    <script src="{% static 'static/js/counter.js' %}"></script>
+    <script src="{% static 'static/js/custom.js' %}"></script>
   </body>
 </html>
